@@ -1,0 +1,2 @@
+*.ply filter=lfs diff=lfs merge=lfs -text
+assets/stone1_gaussian/exports/stone1_2000.ply filter=lfs diff=lfs merge=lfs -text

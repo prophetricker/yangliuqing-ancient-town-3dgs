@@ -1,0 +1,68 @@
+# Private capture data and personal room photos
+/我的房间/
+/建模视频/
+*.MOV
+*.mov
+*.mp4
+*.MP4
+*.avi
+
+# Local logs, caches, temporary files, and generated previews
+*.log
+*.db
+*.bin
+*.pyc
+__pycache__/
+/.playwright-cli/
+/.tmp_*
+/output/*
+!/output/stone1/
+!/output/stone1/contact_sheet.jpg
+
+# Reconstruction workspaces and intermediate assets
+/assets/room_photos/
+/assets/video_review/
+/assets/video_reconstruction/
+/assets/video_reconstruction_8356a32/
+/assets/video_reconstruction_869270dc/
+/assets/stone1_gaussian/*
+!/assets/stone1_gaussian/README.md
+!/assets/stone1_gaussian/exports/
+/assets/stone1_gaussian/exports/*
+!/assets/stone1_gaussian/exports/stone1_2000.ply
+
+# Local 3D authoring files and backups
+*.blend
+*.blend1
+*.glb
+
+# Generic point-cloud and model exports are opt-in.
+*.ply
+
+# The selected 3DGS sample is explicitly allowed and tracked with Git LFS.
+!/assets/stone1_gaussian/exports/stone1_2000.ply
+
+# Vendor or machine-specific configuration
+*.safetensors
+*.onnx
+*.pth
+*.pt
+*.apk
+*.aar
+*.so
+*.dll
+*.dylib
+
+# Keep only a few lightweight, attribution-safe preview images.
+/media/preview/*
+!/media/preview/README.md
+!/media/preview/yangliuqing_title_frame.png
+!/media/preview/yangliuqing_location_board.png
+!/media/preview/yangliuqing_archway_before.png
+!/media/preview/yangliuqing_archway_after.png
+!/media/preview/shijia_gate_before.png
+!/media/preview/shijia_gate_after.png
+
+# Local application forms and other private documents
+*.doc
+*.docx

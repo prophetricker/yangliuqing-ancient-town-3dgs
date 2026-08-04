@@ -1,0 +1,16 @@
+{
+  "pointCloud": {
+    "url": "./assets/room_points.ply",
+    "pointSize": 0.04,
+    "maxSpanMeters": 6,
+    "centerAt": [0, 1.6, 0],
+    "rotation": [0, 0, 0]
+  },
+  "defaultPoint": "center",
+  "points": {
+    "center": {
+      "position": [0, 1.6, 0],
+      "target": [0, 1.6, -1]
+    }
+  }
+}
